@@ -9,3 +9,4 @@ grace-and-bloom.zip
 # Local tool state (not project content)
 .claude/
 .no-amnesia/
+.mokata/
