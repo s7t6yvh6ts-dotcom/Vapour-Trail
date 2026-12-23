@@ -1,3 +1,7 @@
 stock.csv
 __pycache__/
 grace-and-bloom.zip
+
+# simple-workflow plugin artifacts (local-only; delete entries to share via git)
+.simple-workflow/
+.simple-workflow
